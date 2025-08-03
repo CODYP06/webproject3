@@ -1,0 +1,71 @@
+
+@import url('https://fonts.googleapis.com/css2?family=Roboto&display=swap');
+
+body {
+    font-family: 'Roboto', sans-serif;
+    background-color: #e8f5e9;
+    color: #333;
+    margin: 0;
+    padding: 0;
+    line-height: 1.4em;
+}
+
+header, section {
+    max-width: 1000px;
+    margin: 20px auto;
+    padding: 15px;
+    background-color: #ffffff;
+    border: 1px solid #ccc;
+}
+
+
+h1 {
+    color: #2e7d32; /* dark green */
+}
+
+h2 {
+    color: #388e3c;
+}
+
+
+p {
+    text-align: left;
+    margin-bottom: 15px;
+}
+
+
+img {
+    width: 100%;
+    max-width: 400px;
+    height: auto;
+    margin: 10px 0;
+}
+
+
+.float-right {
+    float: right;
+    margin-left: 15px;
+    max-width: 250px;
+}
+
+.clear {
+    clear: both;
+}
+
+
+ul {
+    padding-left: 20px;
+}
+
+li {
+    margin-bottom: 10px;
+}
+
+/* Footer */
+footer {
+    text-align: center;
+    padding: 10px;
+    background-color: #2e7d32;
+    color: white;
+    font-size: 0.9em;
+}
